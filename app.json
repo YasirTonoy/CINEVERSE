@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CineVerse",
+    "slug": "cineverse",
+    "scheme": "cineverse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#090B12"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.cineverse"
+    },
+    "android": {
+      "package": "com.yourname.cineverse",
+      "adaptiveIcon": {
+        "backgroundColor": "#090B12"
+      }
+    },
+    "plugins": ["expo-router"]
+  }
+}
